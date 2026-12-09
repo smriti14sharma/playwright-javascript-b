@@ -1,0 +1,19 @@
+{
+  "name": "playwright-javascript-b",
+  "version": "1.0.0",
+  "description": "Playwright JavaScript automation - Module B (Conduit)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
